@@ -1,0 +1,119 @@
+header {
+  width: 1518px;
+  height: 833px;
+  background-image: url("/images/Rectangle\ 80.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  nav {
+    padding: 16px 80px;
+    @include flex(center, space-between, 20px);
+    .links {
+      @include flex(center, start, 25px);
+      a {
+        @include font(600, 16px, 0%, #ffffff);
+        text-decoration: none;
+      }
+    }
+  }
+  .ours {
+    display: flex;
+    .text {
+      padding: 175px 105px;
+      h2 {
+        @include font(600, 64px, 0%, #ffffff);
+      }
+      p {
+        margin-top: 15px;
+        @include font(400, 18px, 0%, #ffffff);
+      }
+      span {
+        @include font(400, 18px, 0%, #ffffff);
+        @include flex(center, start, 16px);
+      }
+    }
+    .truck {
+      .trus {
+        width: 692px;
+        height: 525px;
+        margin-top: 180px;
+      }
+    }
+  }
+  .nav-top {
+    padding: 30px 112px;
+    width: 1216px;
+    height: 145px;
+    border-radius: 16px;
+    background: #ffffffe5;
+    backdrop-filter: blur(28px);
+    box-shadow: 0px 8px 8px -4px #10182808;
+    box-shadow: 0px 20px 24px -4px #10182814;
+    position: relative;
+    top: -85px;
+    left: 112px;
+    .date-text {
+      margin-left: -70px;
+      @include flex(center, start, 171px);
+      h6 {
+        @include font(400, 16px, 0%, #000000);
+        font-family: "Montserrat";
+      }
+    }
+    .dates {
+      margin-left: -70px;
+      @include flex(center, start, 110px);
+      .veh {
+        margin-top: 10px;
+        padding: 16px;
+        width: 261px;
+        height: 56px;
+        border-radius: 8px;
+        border-width: 1px;
+        padding: 16px;
+        text-align: left;
+        border: none;
+        border: 1px solid #0000001a;
+        background: #ffffff;
+      }
+      .search {
+        margin-top: 10px;
+        padding: 16px;
+        width: 261px;
+        height: 56px;
+        border-radius: 8px;
+        border-width: 1px;
+        padding: 16px;
+        text-align: left;
+        border: none;
+        border: 1px solid #0000001a;
+        background: #ffffff;
+        margin-left: -90px;
+      }
+      .pick-up {
+        padding: 16px;
+        width: 180px;
+        height: 56px;
+        border-radius: 8px;
+        border-width: 1px;
+        border: none;
+        margin-left: -80px;
+        margin-top: 10px;
+        border: 1px solid #0000001a;
+        background-color: #ffffff;
+      }
+      .return {
+        border: none;
+        width: 180px;
+        height: 56px;
+        border-radius: 8px;
+        border-width: 1px;
+        padding: 16px;
+        position: relative;
+        left: -20px;
+        background-color: #ffffff;
+        border: 1px solid #0000001a;
+      }
+    }
+  }
+}

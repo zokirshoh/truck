@@ -1,0 +1,36 @@
+.benefits {
+  width: 1518px;
+  height: 586px;
+  margin-top: -290px;
+  background-color: #007ec1e5;
+  .blog3 {
+    text-align: center;
+    padding-top: 100px;
+    h1 {
+      @include font(700, 48px, 0%, #ffffff);
+      font-family: "Montserrat";
+    }
+    p {
+      @include font(500, 18px, 0%, #ffffff);
+      font-family: "Montserrat";
+      margin-top: 24px;
+    }
+  }
+  .cart-three {
+    margin-top: 35px;
+    @include flex(center, center, 90px);
+    .gifts {
+      text-align: center;
+      h5 {
+        margin-top: 20px;
+        @include font(600, 20px, 0%, #ffffff);
+        font-family: "Montserrat";
+      }
+      p {
+        margin-top: 11px;
+        @include font(400, 16px, 0%, #ffffff);
+        font-family: "Montserrat";
+      }
+    }
+  }
+}

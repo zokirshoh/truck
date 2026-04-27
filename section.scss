@@ -1,0 +1,14 @@
+section {
+  padding: 150px 112px;
+  .imgs {
+    margin-top: 24px;
+    @include flex(center, start, 20px);
+  }
+  .yuks {
+    margin-top: 81px;
+    .yuk {
+      @include flex(center, start, 20px);
+      margin-top: 24px;
+    }
+  }
+}

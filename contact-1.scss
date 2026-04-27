@@ -1,0 +1,22 @@
+.dow {
+  padding: 83.84px 256px;
+  width: 1518px;
+  height: 288px;
+  background-color: #007ec1e5;
+  .container13 {
+    @include flex(center, start, 63px);
+    .ter {
+      h2 {
+        width: 537px;
+        height: 45px;
+        @include font(700, 36px, 0%, #ffffff);
+      }
+      p {
+        width: 488px;
+        height: 51px;
+        margin-top: 20.71px;
+        @include font(400, 16px, 0%, #ffffffe5);
+      }
+    }
+  }
+}

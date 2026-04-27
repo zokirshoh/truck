@@ -1,0 +1,153 @@
+.card {
+  width: 1518px;
+  height: 1734px;
+  background: #f5f5f5;
+  .blog {
+    padding-top: 100px;
+    text-align: center;
+    h1 {
+      @include font(700, 48px, 0%, #0f0f0f);
+    }
+    p {
+      @include font(500, 18px, 0%, #0f0f0f);
+      margin-top: 24px;
+    }
+    .btn {
+      margin-top: 19px;
+      @include flex(center, center, 45px);
+      .black {
+        @include font(500, 18px, 0%, #ffffff);
+        padding: 12px 35px;
+        width: 140px;
+        height: 50px;
+        border-radius: 58px;
+        border: none;
+        background-color: #0f0f0f;
+      }
+      button {
+        @include font(500, 16px, 0%, #000000);
+        padding: 12px 18px;
+        border: none;
+        width: 142px;
+        height: 50px;
+        border-radius: 58px;
+        border-width: 1px;
+        background-color: #ffffff;
+        border: 1px solid #0000000d;
+      }
+    }
+  }
+  .container {
+    padding: 54px 112px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    .cards {
+      margin-top: 32px;
+      padding: 32px 10px;
+      width: 384px;
+      height: 548px;
+      border-radius: 24px;
+      border-width: 1px;
+      border: 1px solid #0000001a;
+      background-color: #ffffff;
+      .eich {
+        width: 339px;
+        height: 237px;
+      }
+      .con {
+        width: 339px;
+        height: 237px;
+      }
+      .trail {
+        width: 354px;
+        height: 238px;
+      }
+      .card-text {
+        padding: 18px;
+        h4 {
+          @include font(600, 20px, 0%, #000000);
+        }
+        p {
+          font-family: "Montserrat";
+          @include font(800, 32px, 0%, #000000);
+          margin-top: 12px;
+          span {
+            @include font(600, 16px, 0%, #000000);
+          }
+        }
+        .spans {
+          margin-top: 16px;
+        }
+        button {
+          padding: 12px 127px;
+          margin-top: 20px;
+          border: none;
+          width: 336px;
+          height: 44px;
+          border-radius: 32px;
+          border-width: 1px;
+          border: 1px solid #000000;
+          background-color: #ffffff;
+          @include font(600, 13px, 0%, #000000);
+          font-family: "Montserrat";
+        }
+      }
+    }
+    .cardss {
+      margin-top: 32px;
+      padding: 18px 10px;
+      width: 384px;
+      height: 548px;
+      border-radius: 24px;
+      border-width: 1px;
+      border: 1px solid #0000001a;
+      background-color: #ffffff;
+      box-shadow: 0px 8px 24px 0px #10182814;
+      box-shadow: 0px 8px 8px -4px #10182808;
+      .card-text {
+        padding: 18px;
+        h4 {
+          @include font(600, 20px, 0%, #000000);
+        }
+        p {
+          font-family: "Montserrat";
+          @include font(800, 32px, 0%, #000000);
+          margin-top: 12px;
+          span {
+            @include font(600, 16px, 0%, #000000);
+          }
+        }
+        .spans {
+          margin-top: 11px;
+        }
+        button {
+          padding: 12px 127px;
+          margin-top: 20px;
+          border: none;
+          width: 336px;
+          height: 44px;
+          border-radius: 32px;
+          border-width: 1px;
+          border: 1px solid #000000;
+          background-color: #000000;
+          @include font(600, 13px, 0%, #ffffff);
+          font-family: "Montserrat";
+        }
+      }
+    }
+  }
+  .bits {
+    @include flex(center, center, 8px);
+    button {
+      border: none;
+      @include flex(center, start, 8px);
+      padding: 16px 40px;
+      width: 227px;
+      height: 56px;
+      border-radius: 64px;
+      display: flex;
+      background-color: #0f0f0f;
+      @include font(700, 16px, 0%, #ffffff);
+    }
+  }
+}

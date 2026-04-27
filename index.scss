@@ -1,0 +1,19 @@
+@import "./mixin.scss";
+@import "./header.scss";
+@import "./section.scss";
+@import "./card.scss";
+@import "./section-1.scss";
+@import "./section-2.scss";
+@import "./contact.scss";
+@import "./contact-1.scss";
+@import "./footer.scss";
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 100%;
+    font-family: "", sans-serif;
+}

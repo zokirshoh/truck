@@ -1,0 +1,71 @@
+footer {
+  width: 1518px;
+  height: 374px;
+  background-color: #0f0f0f;
+  .container22 {
+    padding: 88px 139.38px;
+    @include flex(center, start, 140px);
+    .fot {
+      p {
+        @include font(400, 15px, 0%, #ffffff);
+        font-family: "Cabin";
+        margin-top: 20px;
+      }
+    }
+    .left {
+        margin-top: 25px;
+        h4 {
+            @include font(500, 18px, 0%, #ffffff);
+            font-family: "Cabin";
+        }
+        h5 {
+            margin-top: 20px;
+            @include font(400, 13px, 0%, #ffffff);
+            font-family: "Cabin";
+        }
+        p {
+            margin-top: 10px;
+            @include font(400, 13px, 0%, #ffffff);
+            font-family: "Cabin";
+        }
+    }
+    .center {
+        margin-top: 25px;
+        h4 {
+            @include font(500, 18px, 0%, #ffffff);
+            font-family: "Cabin";
+      }
+      h5 {
+        margin-top: 20px;
+        @include font(400, 13px, 0%, #ffffff);
+        font-family: "Cabin";
+      }
+      p {
+        margin-top: 10px;
+        @include font(400, 13px, 0%, #ffffff);
+        font-family: "Cabin";
+      }
+    }
+    .right {
+        margin-top: 25px;
+      h4 {
+        @include font(500, 18px, 0%, #ffffff);
+        font-family: "Cabin";
+      }
+      p {
+        margin-top: 20px;
+        @include font(400, 13px, 0%, #ffffff);
+        font-family: "Cabin";
+      }
+      input {
+        width: 320px;
+        height: 56px;
+        padding: 14px 16px;
+        margin-top: 20px;
+        @include font(600, 16px, 0%, #BBC8D4);
+        font-family: "Mulish";
+      }
+    }
+  }
+}
+

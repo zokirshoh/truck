@@ -1,0 +1,66 @@
+.contact {
+  padding: 120px;
+  h1 {
+    @include font(700, 40px, 0%, #0f0f0f);
+    font-family: "Montserrat";
+  }
+  .container14 {
+    @include flex(center, center, 1px);
+    text-align: center;
+    margin-top: 105.5px;
+    .ourt {
+      width: 451px;
+      height: 254px;
+      border-radius: 8px;
+      padding: 50px 24px;
+      background-color: #f8d254;
+      p {
+        @include font(400, 16px, 0%, #2d2e2e);
+        padding-top: 24px;
+      }
+      .girl {
+        margin-top: 45px;
+      }
+      h5 {
+        @include font(600, 16px, 0%, #2d2e2e);
+        margin-top: 8px;
+      }
+    }
+    .ours {
+      position: relative;
+      left: 25px;
+      z-index: -10;
+      margin-top: 67px;
+      width: 451px;
+      height: 254px;
+      border-radius: 8px;
+      padding: 50px 24px;
+      background-color: #f7f7f7;
+      p {
+        @include font(400, 16px, 0%, #2d2e2e);
+        padding-top: 24px;
+      }
+      .girl {
+        margin-top: 45px;
+      }
+    }
+    .oursf {
+      position: relative;
+      right: 25px;
+      z-index: -10;
+      margin-top: 67px;
+      width: 451px;
+      height: 254px;
+      border-radius: 8px;
+      padding: 50px 24px;
+      background-color: #f7f7f7;
+      p {
+        @include font(400, 16px, 0%, #2d2e2e);
+        padding-top: 24px;
+      }
+      .girl {
+        margin-top: 45px;
+      }
+    }
+  }
+}
